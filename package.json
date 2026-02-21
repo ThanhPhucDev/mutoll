@@ -1,0 +1,33 @@
+{
+  "name": "multi-bank-server",
+  "version": "3.0.0",
+  "description": "Multi-Bank Server cho ACB, MB, Techcombank, Vietcombank, VietinBank, BIDV, Sacombank, VIB, HDBank, SHB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "pm2": "pm2 start server.js --name multi-bank",
+    "pm2:stop": "pm2 stop multi-bank",
+    "pm2:restart": "pm2 restart multi-bank",
+    "pm2:logs": "pm2 logs multi-bank",
+    "pm2:monit": "pm2 monit",
+    "test": "node test/test-api.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2",
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["bank", "acb", "mb", "techcombank", "vietcombank", "vietinbank", "bidv", "sacombank"],
+  "author": "Your Name",
+  "license": "MIT"
+}
